@@ -3,7 +3,7 @@
 Before starting this project it was necessary to understand how the flash applet was made.
 
 The chrome dev tools helped a lot in this case, by allowing me to check what files were loaded, aswell as looking at the page source code I was able to determine the following:
-* The main **index.html** just contains an embedded swfcombiner flash file and text to display if the browser doen't support flash.
+* The main **index.html** just contains an embedded swfcombiner flash file and text to display if the browser doesn't support flash.
 * All the teacher names/room numbers/class numbers are stored in a file called **timetable.xml** in the same directory. 
 * The main file that gets loaded when opening the page is **swfcombiner.swf**
 * The student timetables are stored in **index.swf** in the same directory.
